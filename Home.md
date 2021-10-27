@@ -22,7 +22,7 @@
 ***
 
 > ### [Tutoriel : Activer le service SSH sur votre Raspberry Pi](https://github.com/didi955/Tutoriels/wiki/Tutoriel:-Activer-le-service-SSH-sur-votre-Raspberry-Pi)
-> #### Fait Dylan
+> #### Fait par Dylan
 
 
 ***
