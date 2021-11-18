@@ -1,4 +1,4 @@
-<div align="center"><h1>  Wiki : BUT - Informatiques</h1></div>
+<div align="center"><h1>  Wiki : BUT - Informatique</h1></div>
 
 ***
 
